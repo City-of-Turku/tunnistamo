@@ -1,4 +1,4 @@
-django>=4.2,<5
+django>=5.2.17,<6
 django-multiselectfield
 django-oauth-toolkit>=2.3
 django-parler
