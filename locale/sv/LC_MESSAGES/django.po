@@ -12,7 +12,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-05-21 08:39+0000\n"
+"POT-Creation-Date: 2026-11-12 13:08+0000\n"
 "PO-Revision-Date: 2019-11-19 15:14+0000\n"
 "Last-Translator: Katarina Pada <katarina.pada@turku.fi>, 2019\n"
 "Language-Team: Swedish (https://www.transifex.com/city-of-helsinki/"
@@ -23,7 +23,7 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 
-#: auth_backends/adfs/opas.py:21 auth_backends/adfs/turku.py:21
+#: auth_backends/adfs/opas.py:22 auth_backends/adfs/turku.py:21
 msgid "Your AD account does not have an associated OID"
 msgstr "Ditt AD-konto har inget anslutet OID"
 

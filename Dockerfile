@@ -29,7 +29,8 @@ COPY package.json /app/package.json
 
 ENV PIP_NO_BINARY=lxml,xmlsec
 RUN pip install -U pip setuptools wheel \
-    && pip install --no-cache-dir -r /app/requirements.txt
+    && pip install --no-cache-dir -r /app/requirements.txt \
+    && pip install --no-cache-dir -r /app/requirements-prod-turku.txt
 RUN npm install
 
 COPY . /app/

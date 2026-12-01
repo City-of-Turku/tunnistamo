@@ -11,7 +11,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Tunnistamo\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-05-21 08:38+0000\n"
+"POT-Creation-Date: 2026-11-12 13:07+0000\n"
 "PO-Revision-Date: 2019-04-17 07:55+0000\n"
 "Last-Translator: Timo Tuominen <dev@hel.fi>, 2019\n"
 "Language-Team: Finnish (https://www.transifex.com/city-of-helsinki-1/"
@@ -22,7 +22,7 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 
-#: auth_backends/adfs/opas.py:21 auth_backends/adfs/turku.py:21
+#: auth_backends/adfs/opas.py:22 auth_backends/adfs/turku.py:21
 msgid "Your AD account does not have an associated OID"
 msgstr "AD-käyttäjätunnukseesi ei ole merkitty OID-tunnistetta"
 
