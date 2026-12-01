@@ -4,9 +4,6 @@
 #
 #    pip-compile --output-file=/tmp/req.txt requirements.in
 #
---no-binary lxml
---no-binary xmlsec
-
 aiohappyeyeballs==2.7.1
     # via aiohttp
 aiohttp==3.14.5
@@ -199,7 +196,7 @@ social-auth-core[openidconnect,saml]==4.9.1
     # via
     #   -r requirements.in
     #   social-auth-app-django
-soupsieve==3.0.4
+soupsieve==4.0
     # via beautifulsoup4
 sqlparse==0.6.0
     # via django
